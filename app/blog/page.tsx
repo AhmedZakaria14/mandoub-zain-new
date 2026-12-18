@@ -61,6 +61,14 @@ export default function BlogIndexPage() {
           </div>
 
         </div>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
+          '@context': 'https://schema.org', '@type': 'CollectionPage',
+          url: 'https://www.zain5grouter.com/blog', inLanguage: 'ar',
+          mainEntity: { '@type': 'ItemList', itemListElement: blogPosts.map((entry, index) => ({
+            '@type': 'ListItem', position: index + 1, name: entry.title,
+            url: 'https://www.zain5grouter.com/blog/' + entry.slug
+          })) }
+        }).replace(/</g, '\\u003c') }} />
       </main>
       <Footer />
     </div>
