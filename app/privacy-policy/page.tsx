@@ -4,6 +4,7 @@ import { PHONE_NUMBER } from '@/lib/config';
 
 export const metadata = {
   ...siteMetadata('سياسة الخصوصية'),
+  alternates: { canonical: '/privacy-policy' },
 };
 
 export default function PrivacyPolicy() {

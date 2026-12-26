@@ -3,6 +3,7 @@ import { Header, Footer } from '@/components/LayoutComponents';
 
 export const metadata = {
   ...siteMetadata('شروط الاستخدام'),
+  alternates: { canonical: '/terms-of-use' },
 };
 
 export default function TermsOfUse() {
